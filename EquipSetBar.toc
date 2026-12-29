@@ -4,5 +4,6 @@
 ## Version: @project-version@
 ## IconTexture: Interface\Icons\INV_Chest_Chain
 ## SavedVariables: EquipSetBarDB
+## X-Curse-Project-ID: 1916187
 
 EquipSetBar.lua
