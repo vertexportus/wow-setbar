@@ -1,7 +1,7 @@
 ## Interface: 16001
 ## Title: Equip Set Bar
 ## Notes: A button bar with one button for each set in the Equipment Manager.
-## Version: 1.0.1
+## Version: @project-version@
 ## IconTexture: Interface\Icons\INV_Chest_Chain
 ## SavedVariables: EquipSetBarDB
 
