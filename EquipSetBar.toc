@@ -7,3 +7,4 @@
 ## X-Curse-Project-ID: 1916187
 
 EquipSetBar.lua
+SlotToggles.lua

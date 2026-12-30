@@ -8,6 +8,7 @@ Equip Set Bar adds a button bar with one button for each set in the game's built
 - **See what you are wearing.** Worn sets get a green border. Sets that work together, such as an armor set and a weapon set, can light up at the same time.
 - **Missing items stand out.** If part of a set isn't on you, its icon turns red and the tooltip shows how many items are missing.
 - **Works around combat.** The game only allows weapon swaps in combat. Click a set in combat and the rest of it goes on when combat ends.
+- **Quick small sets.** While you make or edit a set in the character window, every gear slot has a checkbox. Click the checkbox icon at the top right to include or ignore all slots, the trinkets, or the weapons at once.
 - **Fits your UI.** Move and lock the bar, lay it out horizontally or vertically, choose from three button sizes, and show or hide set names.
 
 ## Getting started
@@ -18,7 +19,7 @@ Equip Set Bar adds a button bar with one button for each set in the game's built
 
 ## Using armor and weapon sets together
 
-In the Equipment Manager, ignore the weapon slots in your armor set, and ignore everything except the weapon slots in your weapon set. Save both, and you can mix and match them from the bar.
+In the Equipment Manager, uncheck the weapon slots in your armor set, and check only the weapon slots in your weapon set. Save both, and you can mix and match them from the bar.
 
 ## Commands
 
